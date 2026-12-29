@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Missouri permit study guide</title>
+<meta name="claude:search" content="A phone study app for the Missouri Class F instruction permit written test and road sign test. It has a two-day plan, key facts by chapter, a sheet of numbers to memorize, drawn road signs and four 25-question practice tests with explanations and an answer key. Bold yellow and black road-sign look. Also known as a driver's permit practice test, DMV quiz or learner's permit flashcards.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17181a);--ink:light-dark(#141414,#f4f3ee);--soft:light-dark(#f1f1ee,#26282b);--line:light-dark(#cfcfc9,#44474b);--dim:light-dark(#55554f,#b9b8b0);--yel:#ffc90e;--on:#141414;--ok:light-dark(#0b6b3a,#6fd79c);--okbg:light-dark(#dff3e6,#153a26);--no:light-dark(#b3121d,#ff9a94);--nobg:light-dark(#fde4e3,#4a1a1b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Overpass,"Highway Gothic",Arial,sans-serif;overflow-x:clip;padding-bottom:84px}
+main{max-width:860px;margin:auto;padding:0 18px 32px}
+h1,h2,h3{line-height:1.1;margin:0;font-weight:900;text-wrap:balance}h2{font-size:32px;margin:28px 0 8px}h3{font-size:21px;margin:26px 0 8px}
+p{margin:8px 0;max-width:66ch}small,.dim{color:var(--dim);font-size:15px}a{color:inherit}
+button{font:700 17px/1.25 Overpass,Arial,sans-serif;color:var(--ink);background:var(--soft);border:2px solid var(--line);border-radius:10px;min-height:48px;padding:11px 16px;cursor:pointer;text-align:left}
+button.go{background:var(--yel);color:var(--on);border-color:var(--on);text-align:center}
+button:disabled{opacity:1;cursor:default}
+:focus-visible{outline:3px solid #1c6fe0;outline-offset:2px}
+section[hidden]{display:none}
+nav{position:fixed;inset:auto 0 0;background:#141414;display:flex;justify-content:center;z-index:5;padding-bottom:env(safe-area-inset-bottom,0px)}
+nav button{flex:1;max-width:150px;background:none;border:0;border-top:5px solid transparent;border-radius:0;color:#fff;text-align:center;padding:12px 2px;font-size:15px;min-height:60px}
+nav button[aria-current=page]{border-color:var(--yel);color:var(--yel)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<section id="v-start">
+<style>
+.hero{background:var(--yel);color:var(--on)}
+.hero>div{max-width:860px;margin:auto;padding:26px 18px 30px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:18px;align-items:center}
+.hero h1{font-size:clamp(33px,7vw,52px)}.hero svg{width:100%;display:block}.hero p{font-weight:600}
+.hero button{background:#141414;color:#fff;border-color:#141414;width:100%;text-align:center}
+.hero .btns{grid-column:1/-1;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.hero .btns button+button{background:none;color:#141414}
+.step{display:flex;gap:14px;align-items:flex-start;padding:13px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.step input{width:26px;height:26px;flex:none;margin:1px 0 0;accent-color:#d9a400}
+.step b{display:block}
+.box{background:var(--soft);border-radius:12px;padding:16px 18px;margin:14px 0}.box p:first-child{margin-top:0}.box p:last-child{margin-bottom:0}
+ul{padding-left:20px;margin:8px 0}li{margin:7px 0}
+</style>
+<div class="hero"><div>
+<div><h1>Missouri permit study guide</h1><p>Class F instruction permit. Every answer comes from the August 2026 state Driver Guide.</p></div>
+<svg viewBox="0 0 220 220" role="img" aria-label="Yellow diamond road sign reading 20 of 25 to pass"><path d="M104 150h12v70h-12z" fill="#77786f"/><path d="M110 150h6v70h-6z" fill="#5c5d56"/><rect x="38" y="30" width="144" height="144" rx="13" transform="rotate(45 110 102)" fill="#141414"/><rect x="44" y="36" width="132" height="132" rx="9" transform="rotate(45 110 102)" fill="#ffd93b"/><rect x="50" y="42" width="120" height="120" rx="6" transform="rotate(45 110 102)" fill="none" stroke="#141414" stroke-width="4"/><g text-anchor="middle" fill="#141414" font-family="Overpass,Arial,sans-serif" font-weight="900"><text x="110" y="105" font-size="62">20</text><text x="110" y="130" font-size="22">of 25</text><text x="110" y="150" font-size="17">to pass</text></g></svg>
+<div class="btns"><button id="resume">Start practice test 1</button><button id="toplan">See the two-day plan</button></div>
+</div></div>
+<main>
+<h2 id="plan">Two-day plan</h2>
+<p>Starting from zero, this covers what matters most in about three hours. Tick things off as you go.</p>
+<div id="steps"></div>
+<h2>Test day</h2>
+<ul>
+<li><b>Bring original ID.</b> For a teen's written test: a certified birth certificate, a valid passport, or a Missouri nondriver ID not expired more than six months. School IDs, Social Security cards and laminated birth certificates are not accepted.</li>
+<li><b>What you'll take:</b> the 25-question written test, a road sign test and a vision test (20/40 or better, with glasses or contacts if you need them). It is not open book, and phones are banned.</li>
+<li><b>No appointment, no fee</b> for the written test. If you don't pass, you can take it up to twice a day.</li>
+<li><b>Closed Friday, January 1, 2027.</b> All driver exam stations close for New Year's Day. Offices also stop written tests a little before lunch and closing.</li>
+<li><b>Passing isn't the permit.</b> Take your test record to a license office to buy it ($10). At 15, a parent, stepparent, legal guardian or certified trainer comes along to sign. Bring proof of identity, lawful status, Social Security number and Missouri residency.</li>
+</ul>
+<p><a href="https://dor.mo.gov/forms/Driver%20Guide.pdf">Official Driver Guide</a> · <a href="https://apps.mshp.dps.mo.gov/MSHPWeb/PatrolDivisions/DVSD/DE/faqs.html">Highway Patrol testing FAQ</a></p>
+<p class="dim">Practice questions are written from the guide. They are not the state's actual test questions.</p>
+</main></section>
+
+<section id="v-learn" hidden><main>
+<style>
+details{border-bottom:2px solid var(--line)}summary{cursor:pointer;padding:15px 0;font-weight:700;font-size:19px;line-height:1.25}
+summary i{font-style:normal;background:var(--yel);color:var(--on);font-size:14px;border-radius:5px;padding:2px 7px;margin-left:6px;white-space:nowrap}
+details button{margin:6px 0 18px}
+</style>
+<h2>Key facts by chapter</h2><p>Short on time? Do the chapters marked “Do first”. Chapter 15 covers commercial vehicles and is not on the Class F test.</p>
+<div id="chaps"></div></main></section>
+
+<section id="v-numbers" hidden><main>
+<style>
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));column-gap:32px}
+.n{display:grid;grid-template-columns:112px minmax(0,1fr);gap:14px;align-items:center;border-bottom:1px solid var(--line);padding:9px 0;line-height:1.3}
+.n b{font-size:23px;font-weight:900;line-height:1.05}
+.bar{display:grid;grid-template-columns:62px minmax(0,1fr) 58px;gap:8px;align-items:center;margin:7px 0;font-weight:700}
+.bar div{display:flex;height:24px}.bar i{background:var(--ink)}.bar u{background:var(--yel)}
+</style>
+<h2>Numbers to memorize</h2><p>Read this the night before and again the morning of the test.</p>
+<div id="nums"></div>
+<h3>Stopping distance on dry, level road</h3>
+<p>Dark is reaction distance (1.5 seconds). Yellow is braking distance. Total in feet.</p><div id="bars"></div>
+<div class="box"><p><b>70 or 75 on rural interstates?</b> The guide prints both. Its speed table says 75, but a paragraph below still says interstates max out at 70. State law raised the maximum to 75 in August 2026, on stretches the state selects. Know both, and drive what's posted. The practice tests skip this one.</p></div>
+</main></section>
+
+<section id="v-signs" hidden><main>
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:22px 16px}
+.grid svg{width:104px;height:104px;display:block;margin-bottom:6px}.grid b{display:block;line-height:1.2}.grid span{font-size:15px;line-height:1.35;display:block;color:var(--dim)}
+.cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:10px}
+.cols div{border-radius:9px;padding:13px;min-height:86px;font-size:15px;line-height:1.3;border:2px solid #141414}.cols b{display:block;font-size:18px}
+</style>
+<h2>Road signs</h2><p>There is a separate sign test. Learn color and shape first, because they tell you the type of sign before you can read it.</p>
+<button class="go" data-run="signs">Quiz me on signs</button>
+<h3>What colors mean</h3><div class="cols" id="cols"></div>
+<h3>What shapes mean</h3><div class="grid" id="shapes"></div>
+<h3>Signs to recognize</h3><div class="grid" id="signs"></div>
+<h3>Hand signals</h3><div class="grid" id="hands"></div>
+<h3>Lines and lights</h3><ul>
+<li><b>Yellow lines</b> separate traffic going opposite ways. <b>White lines</b> separate traffic going the same way.</li>
+<li><b>Broken line:</b> you may cross to pass. <b>Solid line:</b> don't cross to pass.</li>
+<li><b>Flashing red</b> means the same as a stop sign. <b>Flashing yellow</b> means slow down and use caution.</li>
+<li><b>Steady yellow:</b> stop unless you're in the intersection or too close to stop safely.</li>
+<li><b>Flashing yellow arrow:</b> you may turn after yielding to oncoming traffic and pedestrians.</li>
+<li><b>Signal is dark or broken:</b> treat it as a four-way stop.</li></ul>
+</main></section>
+
+<section id="v-tests" hidden><main>
+<style>
+.tests{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin:14px 0}
+.tests button{display:flex;justify-content:space-between;gap:10px;align-items:center;min-height:70px;font-size:19px}.tests small{color:inherit;font-weight:600;text-align:right}
+.tog{display:flex;gap:12px;align-items:center;min-height:44px;margin:8px 0}.tog input{width:24px;height:24px;accent-color:#d9a400}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 0 6px;font-weight:700}
+.top button{min-height:44px;padding:8px 14px}
+.prog{height:10px;background:var(--soft);border-radius:5px;overflow:hidden}.prog i{display:block;height:100%;background:var(--yel)}
+.q{font-size:23px;line-height:1.25;font-weight:700;margin:20px 0 16px}.qs svg{width:170px;height:170px;display:block;margin:16px auto 0}
+.opts{display:grid;gap:10px}.opts button{font-weight:600;background:var(--bg)}
+.opts .ok{background:var(--okbg);border-color:var(--ok)}.opts .no{background:var(--nobg);border-color:var(--no)}.opts .pick{background:var(--soft);border-color:var(--ink)}
+.why{margin:16px 0}.why b.ok{color:var(--ok)}.why b.no{color:var(--no)}
+.score{background:var(--yel);color:var(--on);border-radius:14px;padding:22px;margin:18px 0}.score b{font-size:58px;line-height:1;font-weight:900;display:block}.score p{margin:8px 0 0;font-weight:600}
+.key{border-bottom:1px solid var(--line);padding:13px 0}.key p{margin:3px 0}.key svg{width:64px;height:64px}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+</style>
+<div id="menu"><h2>Practice tests</h2><p>Four tests, 100 different questions. Each is the real length: 25 questions, 20 to pass.</p>
+<div class="tests" id="tlist"></div>
+<label class="tog"><input type="checkbox" id="fb"> Show the answer after each question</label>
+<p class="dim">Leave this on for tests 1 and 2. Turn it off for 3 and 4 to feel like the real thing.</p>
+<h3>Extra practice</h3><div class="tests" id="extra"></div>
+<button id="reset">Clear all progress</button></div>
+<div id="run" hidden aria-live="polite"></div>
+</main></section>
+
+<nav aria-label="Sections"><button data-v="start">Start</button><button data-v="learn">Learn</button><button data-v="numbers">Numbers</button><button data-v="signs">Signs</button><button data-v="tests">Tests</button></nav>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+/* chapter, question, right answer, three wrong answers, why */
+const Q=[
+/* TEST 1 */
+[3,"Two cars reach an intersection with no signs or signals at about the same time. Who yields?","The driver who has the other car on the right","The driver who has the other car on the left","The driver of the smaller vehicle","The driver who is going straight","With no stop sign or signal, yield to vehicles coming from the right."],
+[3,"You are turning left at a green light and a car is coming straight toward you. What must you do?","Yield to the oncoming car","Turn quickly before it arrives","Honk, then turn","Flash your lights so it stops","Drivers turning left must yield to oncoming vehicles going straight."],
+[3,"How far before a turn should you signal?","At least 100 feet","At least 25 feet","At least 50 feet","At least 500 feet","Signal at least 100 feet before you turn."],
+[3,"A school bus is stopped with red lights flashing on a two-lane road. Who must stop?","Traffic in both directions","Only traffic behind the bus","Only oncoming traffic","Only traffic in the bus's lane","On a two-lane road, vehicles going either direction must stop."],
+[7,"What does a flashing red light mean?","The same as a stop sign","Slow down and use caution","Yield only to pedestrians","The signal is about to turn green","Stop completely, then go when it's clear."],
+[7,"A traffic signal is completely dark. How do you treat the intersection?","As a four-way stop","As a green light","As a yield sign","As a flashing yellow light","Dark or broken signals are treated as a four-way stop."],
+[7,"What do yellow lines on the road separate?","Traffic moving in opposite directions","Traffic moving in the same direction","Car lanes from bike lanes","Driving lanes from parking spaces","Yellow is for opposite directions. White is for the same direction."],
+[7,"What color are construction and work zone signs?","Orange","Yellow","Brown","Blue","Orange means construction."],
+[10,"For a driver under 21, what blood alcohol level is illegal?","0.02% or more","0.05% or more","0.08% or more","0.10% or more","The limit is 0.02% under 21 and 0.08% for adults."],
+[10,"What happens if you refuse a chemical test for alcohol?","You lose your license for one year","You get a written warning","You lose your license for 30 days","You pay a fine but keep your license","Refusing means your license is taken for one year."],
+[8,"What is a good rule for safe following distance?","The three-second rule","The one-second rule","The one car length rule","The ten-foot rule","If you reach the object before you finish counting three seconds, you're too close."],
+[9,"When must you switch to low beams for an oncoming vehicle?","Within 500 feet","Within 100 feet","Within 200 feet","Within 1,000 feet","Low beams within 500 feet of an oncoming vehicle, and within 300 feet behind one."],
+[8,"Your windshield wipers are on because of rain. What else does the law require?","Headlights on","Hazard flashers on","High beams on","Fog lights on","Headlights are required whenever weather requires wipers."],
+[9,"Your car starts to skid. What should you do first?","Take your foot off the accelerator","Slam on the brakes","Speed up to regain grip","Shift into park","Ease off the gas, don't brake, and steer the way your rear wheels are sliding."],
+[4,"A blind pedestrian with a white cane is crossing. What must you do?","Come to a complete stop","Honk so they know you're there","Slow down and steer around","Continue if you have a green light","You must stop completely for a blind pedestrian with a white cane or guide dog."],
+[5,"Which of these is a legal place to park?","On the right side, facing with traffic","Beside a yellow-painted curb","On a crosswalk","Across a driveway","Never park facing against traffic, by a yellow curb, on a crosswalk or across a driveway."],
+[5,"You park facing downhill next to a curb. Which way do your wheels go?","To the right","To the left","Straight ahead","Either way is fine","Downhill, turn right, with or without a curb."],
+[6,"What is the left lane of a highway for?","Passing","Slow traffic","Stopping in an emergency","Entering the highway","Use the left lane only to pass."],
+[6,"You miss your highway exit. What should you do?","Go on to the next exit","Back up on the shoulder","Make a U-turn across the median","Stop and wait for a gap","Never stop or back up on a highway."],
+[11,"How many points in 18 months can suspend your license?","8 or more","4 or more","6 or more","15 or more","Eight points in 18 months is a suspension. Four in 12 months is a warning letter."],
+[16,"While your car is moving, which phone use is legal?","A hands-free call","Reading a text","Holding the phone to talk","A video call","Hands-free calls started with one touch or swipe are allowed."],
+[1,"At 15 with an instruction permit, where must your supervising driver sit?","In the front seat","In any seat","In the seat behind you","In a car following you","The supervising adult rides in the front seat."],
+[1,"How many hours of supervised practice do you need before an intermediate license?","40 hours, 10 of them at night","20 hours, 5 of them at night","30 hours, all in daylight","60 hours, 20 of them at night","It's 40 hours total, including at least 10 at night."],
+[13,"What must every driver in Missouri have?","Liability insurance","Collision insurance","Roadside assistance","A dash camera","Missouri requires liability insurance."],
+[4,"When you pass a motorcycle, how much room should you give it?","A full lane width","Half a lane","About one foot","Enough to share the lane","Motorcycles get a full lane. Never share it."],
+/* TEST 2 */
+[3,"At a four-way stop, who goes first?","The driver who got there first","The driver going fastest","The driver turning left","The driver of the largest vehicle","First to arrive goes first, after a complete stop."],
+[3,"You approach a roundabout. Who has the right of way?","Traffic already in the circle","Traffic entering the circle","The largest vehicle","Whoever signals first","Yield to traffic in the circle and to people in crosswalks, then enter when there's a gap."],
+[3,"Which way does traffic move in a roundabout?","Counterclockwise, to the right of the island","Clockwise, to the left of the island","Either way, if it's clear","Straight across the center island","Bear right and go counterclockwise. Never turn left to enter."],
+[3,"You hear a siren and see flashing lights behind you. What do you do?","Pull to the right and stop","Speed up to stay ahead","Stop right where you are","Move into the left lane","Pull to the right edge and stay stopped until it passes."],
+[3,"You are in an intersection when an ambulance approaches. What should you do?","Drive through, then pull over","Stop in the intersection","Back out of the intersection","Turn left right away","Clear the intersection first, then pull right."],
+[3,"When may you pass another vehicle on the right?","When it is making a left turn","When it is going too slowly","When you use the shoulder","When you are late","Passing on the right is allowed when the other car is turning left, or where there are enough lanes. Never use the shoulder."],
+[3,"You may not pass on the left within how many feet of an intersection or railroad crossing?","100 feet","25 feet","50 feet","300 feet","No passing within 100 feet of an intersection, railroad crossing, bridge or tunnel."],
+[7,"What shape is a warning sign?","Diamond","Octagon","Pentagon","Circle","Diamonds warn of hazards ahead."],
+[7,"What does a round yellow sign tell you?","A railroad crossing is ahead","A school is ahead","A roundabout is ahead","The road is closed","Round is used only for the railroad advance warning sign."],
+[7,"What does a pentagon-shaped sign mean?","School zone or crossing","No passing zone","Hospital ahead","State highway","Five sides, like a schoolhouse."],
+[7,"What color signs point to motorist services like gas and food?","Blue","Green","Brown","White","Blue is services. Green is direction and distance. Brown is recreation."],
+[7,"How far from the tracks must you stop when railroad lights are flashing?","15 to 50 feet","5 to 10 feet","60 to 100 feet","At least 200 feet","Stop between 15 and 50 feet away, and wait until the train has passed."],
+[7,"What must you do at a railroad crossbuck sign?","Yield to trains","Always stop for 10 seconds","Speed up and clear the tracks","Sound your horn","A crossbuck means the same as a yield sign."],
+[7,"What is the speed limit in a Missouri city or town if no sign is posted?","25 mph","20 mph","35 mph","45 mph","It's 25 unless posted otherwise."],
+[7,"What is the slowest you may drive on an interstate in normal conditions?","40 mph","30 mph","45 mph","55 mph","The interstate minimum is 40 mph."],
+[10,"What is the illegal blood alcohol level for drivers 21 and over?","0.08% or more","0.02% or more","0.15% or more","0.20% or more","It's 0.08% for adults and 0.02% for drivers under 21."],
+[8,"What is the only reason to use your horn?","To warn other drivers","To say hello","To tell slow drivers to move","To show you are angry","The guide gives one reason: to warn others."],
+[8,"Another driver is tailgating you and there is a right lane. What should you do?","Move to the right lane","Brake hard to warn them","Speed up","Turn on your high beams","Move over. If you can't, slow down gradually. Never brake suddenly."],
+[9,"At what speed can hydroplaning begin?","Any speed over 35 mph","Only over 55 mph","Only over 65 mph","Any speed over 10 mph","It can happen above 35. In severe rain, tires can lose all contact at 55."],
+[9,"Which headlights should you use in fog?","Low beams","High beams","No lights","Parking lights only","High beams make it harder to see in fog."],
+[9,"What part of the road freezes first?","Bridges and overpasses","City side streets","Parking lots","Tunnels","Bridges and overpasses get slippery before the rest of the road."],
+[5,"You park facing uphill next to a curb. Which way do your wheels go?","To the left","To the right","Straight ahead","Either way is fine","Uphill with a curb is the only time you turn left."],
+[11,"What happens if you get 12 points in 12 months?","Your license is revoked for one year","You get a warning letter","Your license is suspended for 10 days","You pay a $20 fine only","Twelve points in 12 months is a one-year revocation."],
+[1,"How long must you hold an instruction permit before an intermediate license?","At least 6 months (182 days)","At least 30 days","At least 3 months (90 days)","At least 12 months (365 days)","It's 182 days, counted from the day after the permit is issued."],
+[16,"What is the riskiest distraction, according to the guide?","Text messaging","Listening to the radio","Talking to passengers","Using climate controls","Texting takes your eyes, your hands and your mind off driving."],
+/* TEST 3 */
+[3,"A school bus is stopped on the other side of the road, facing you. On what kind of road may you keep going?","One with four or more lanes","One with two lanes","Any road with a painted center line","None, you must always stop","Oncoming traffic on a highway with four or more lanes doesn't have to stop. Traffic behind the bus does."],
+[3,"How long must you stay stopped for a school bus?","Until it moves or the driver waves you on","For 10 seconds","Until the children are off the bus","Until the car behind you honks","Stay stopped until the bus moves or its driver signals you to go. Then watch for children."],
+[3,"A police car is stopped on the shoulder with its lights on. You're on a four-lane road. What should you do?","Change lanes away from it if it's safe","Stop behind it","Speed up to get past","Honk as you pass","Move over a lane. If you can't do it safely, slow down."],
+[3,"How far may you travel in a two-way left-turn lane?","No more than 500 feet","No more than 100 feet","No more than 1,000 feet","As far as you need","It's for turning, not traveling. Don't use it to enter from a side street."],
+[3,"Where should you never make a U-turn?","Near the crest of a hill","On a wide, empty street","In a place with a clear view","Where a sign allows it","Not on curves, near hilltops, at “No U-Turn” signs, or at intersections with a signal or police officer."],
+[3,"You miss your exit in a roundabout. What do you do?","Keep going around to your exit","Stop and back up","Change lanes sharply","Turn left across the island","Continue around. Don't stop or change lanes in the circle."],
+[3,"What is the minimum extra fine for a first offense of speeding in a work zone on a state road?","$250","$50","$100","$500","At least $250 for the first offense and $300 after that."],
+[3,"A funeral procession is moving through traffic. What may you not do?","Drive between its vehicles","Let it go by","Pass it in a marked passing lane","Wait at the intersection","Never cut between vehicles in a moving procession or join it to gain right of way."],
+[4,"What is a truck's “No-Zone”?","The areas where the driver can't see you","The lane only trucks can use","Where trucks can't park","A zone where trucks can't enter","No-Zones are blind spots on all sides. Don't linger there."],
+[4,"After passing a truck, when is it safe to move back in front?","When you see the whole cab in your mirror","As soon as you pass its front bumper","When the driver honks","After counting to one","Wait until you can see the cab in your rearview mirror."],
+[4,"Where there is no sidewalk, which way should pedestrians walk?","Facing traffic","With traffic","In the middle of the lane","On either side","Walk facing traffic so you can see cars coming."],
+[4,"A car ahead has stopped at a crosswalk for a pedestrian. What should you do?","Stop and do not pass it","Pass it on the left","Pass it on the right","Honk until it moves","Never pass a vehicle that is stopped for a pedestrian."],
+[4,"How should you treat a bicyclist at an intersection?","The same as any other vehicle","As a pedestrian who must wait","As having no right of way","As having to use the sidewalk","Bicycles get the same consideration as any vehicle."],
+[7,"What does a solid yellow line on your side of the center mean?","Do not pass","Passing is allowed","The lane is ending","One-way traffic","A solid yellow line on your side marks a no-passing zone."],
+[7,"What does a flashing yellow arrow mean?","You may turn after yielding","Your turn is protected","You must stop and wait","The light is broken","Yield to oncoming traffic and pedestrians, then turn when there's a gap."],
+[7,"You want to turn right at a steady red light with no sign posted. What must you do first?","Come to a complete stop","Slow to 5 mph","Honk","Nothing, just turn","Stop completely, yield, then turn if it's clear."],
+[7,"What is the only triangle-shaped traffic sign with its point down?","Yield","Stop","No passing zone","School crossing","The red and white triangle means yield."],
+[7,"What does an orange triangle on the back of a vehicle mean?","It travels under 25 mph","It carries hazardous material","It makes wide turns","It is a student driver","The slow-moving vehicle emblem is for vehicles under 25 mph."],
+[6,"What should you do in an acceleration lane?","Reach highway speed, then merge","Stop at the end and wait","Stay under 25 mph","Merge right away at low speed","Match the speed of traffic before you merge."],
+[6,"You feel sleepy on the highway. What is the best choice?","Pull off at a rest stop","Open a window and keep going","Turn up the radio","Drive faster to get home","Leave the highway at the nearest rest stop or service area."],
+[8,"Which passengers must be belted with an intermediate license holder driving?","All of them","Only those in front","Only those under 16","Only children","Every passenger must be restrained."],
+[9,"Your tire blows out. What should you do?","Hold the wheel tightly and ease off the gas","Brake as hard as you can","Turn the wheel sharply","Shift into reverse","Don't brake until you've almost stopped, then turn on your flashers."],
+[9,"Your brakes suddenly fail. What should you try first?","Pump the pedal fast and hard","Turn off the engine","Open your door","Pull the parking brake all at once","Pump first. Then use the parking brake gradually and shift to a low gear."],
+[1,"With an intermediate license, when can't you drive alone?","1 a.m. to 5 a.m.","9 p.m. to midnight","10 p.m. to 6 a.m.","Any time after dark","Exceptions are school activities, work and emergencies."],
+[14,"What color must your taillights be?","Red","White","Amber","Blue","You need at least two red taillights and two white headlights."],
+/* TEST 4 */
+[3,"What does the law say about right of way?","It says who must yield","It gives it to the first driver to honk","It gives it to the driver on the bigger road","It gives it to the faster car","The law never gives anyone the right of way. It only says who must yield it."],
+[3,"You are leaving a driveway onto a street. Who must yield?","You must yield to everyone on the road","Cars on the street must yield","Pedestrians must yield to you","Whoever is going slower","Yield to pedestrians and to vehicles already on the road."],
+[3,"An emergency vehicle approaches while you're inside a roundabout. What should you do?","Exit, then pull to the right","Stop inside the circle","Keep circling until it leaves","Pull onto the center island","Never stop inside. Leave the circle and pull right."],
+[3,"How far before its stop will a school bus flash amber lights?","500 feet","50 feet","100 feet","1,000 feet","Amber lights flash 500 feet before the bus stops."],
+[3,"Your arm is out the window, bent straight up. What are you signaling?","Right turn","Left turn","Stop","Backing up","Up is right, straight out is left, down is stop."],
+[3,"Your arm is out the window, pointing down. What are you signaling?","Stop","Right turn","Left turn","Pass me","Down means stopping or slowing."],
+[4,"At 55 mph, about how far can a loaded tractor-trailer need to stop?","Nearly 400 feet","About 100 feet","About 150 feet","About 200 feet","A loaded truck may need close to 400 feet."],
+[4,"What should you do before opening your car door on a street?","Check for bicycles and traffic","Honk twice","Turn on your flashers","Turn the wheels right","Look for bicyclists and cars first."],
+[4,"Another driver is acting out of road rage. What should you do?","Stay calm and don't react","Follow them to get their plate","Gesture back","Brake in front of them","Don't engage. Pull off somewhere safe and call *55, or 911 in a metro area."],
+[5,"What is the fine range for illegally parking in a disabled parking space?","$50 to $300","$10 to $25","$25 to $50","$500 to $1,000","The fine is $50 to $300. Parking in the access aisle is illegal too."],
+[2,"When parallel parking, how close to the curb must you be on the driving test?","Within 18 inches","Within 6 inches","Within 30 inches","Within 36 inches","No more than 18 inches from the curb."],
+[7,"What does a pennant-shaped sign mark?","A no-passing zone","A school zone","A state park","A railroad crossing","The sideways triangle marks where no passing begins."],
+[7,"What color are signs for parks and recreation areas?","Brown","Green","Blue","Orange","Brown means public recreation and cultural interest."],
+[7,"What do white lines on the road separate?","Traffic moving in the same direction","Traffic moving in opposite directions","Turn lanes from oncoming cars","The road from railroad tracks","White is for the same direction."],
+[7,"The traffic light turns steady yellow as you approach. What should you do?","Stop, unless you're too close to stop safely","Speed up to beat the red","Always continue through","Stop in the intersection","Stop unless you're already in the intersection or can't stop safely."],
+[7,"What is the maximum speed on a lettered state road if no sign is posted?","55 mph","45 mph","50 mph","65 mph","Lettered roads are 55 unless posted otherwise."],
+[7,"No crosswalk is painted at an intersection. Do you still yield to pedestrians crossing there?","Yes, some crosswalks are unmarked","No, they need a painted crosswalk","No, only at traffic signals","Only in school zones","Some crosswalks are unmarked. Pedestrians in them still come first."],
+[8,"When must headlights be on at night?","30 minutes after sunset to 30 minutes before sunrise","Midnight to sunrise","Only on unlit roads","Two hours after sunset to sunrise","It's a half hour after sunset until a half hour before sunrise."],
+[8,"Stopping distance is braking distance plus what?","Reaction distance","Following distance","Passing distance","Parking distance","It's how far you go before braking, plus how far you go while braking."],
+[9,"How much following distance should you leave on snow or ice?","About 8 to 10 seconds","About 2 seconds","About 3 seconds","About 4 to 5 seconds","Leave eight to ten seconds."],
+[9,"Your car stalls on the tracks and a train is coming. Which way should you run?","Toward the train, away from the tracks","Away from the train, along the tracks","Straight down the tracks","Stay in the car","Get off the tracks and run toward the direction the train is coming from, so debris won't hit you."],
+[9,"A vehicle is coming at you head-on in your lane. What should you not do?","Swing into the left lane","Slow down","Pull to the right","Sound your horn","The other driver may move back into that lane."],
+[10,"What does Missouri's Abuse and Lose law do to a driver under 21 for a first alcohol offense while driving?","Takes the license for 90 days","Gives a warning only","Takes the license for 10 days","Adds two points","It's a 90-day loss of license."],
+[11,"How many points do you get for failing to stop for a school bus?","5 points","2 points","3 points","12 points","Five points, plus a court-ordered suspension."],
+[13,"What is Missouri's minimum liability insurance?","$25,000 per person, $50,000 per crash, $25,000 property","$10,000 per person, $20,000 per crash, $5,000 property","$50,000 per person, $75,000 per crash, $50,000 property","$100,000 per person, $300,000 per crash, $100,000 property","Remember it as 25/50/25."]
+];
+const CH=[
+[3,"Rules of the road",1,["The law says who must <b>yield</b> the right of way. It never gives it to anyone.","No signs or signals: yield to the car on your <b>right</b>.","Turning left: yield to oncoming traffic going straight.","Four-way stop: first to arrive goes first, after a full stop.","Entering from a driveway, alley or parking lot: yield to pedestrians and traffic on the road.","<b>Signal at least 100 feet</b> before turning.","<b>No passing on the left</b> on a hill or curve you can't see past, across a solid yellow line, or within 100 feet of an intersection, railroad crossing, bridge or tunnel.","<b>Passing on the right</b> is allowed when the other car is turning left, on a one-way street, or on roads with enough lanes. Never on the shoulder.","<b>Emergency vehicle coming:</b> clear the intersection, pull right, stop until it passes.","<b>Emergency vehicle stopped:</b> change lanes away from it on a road with four or more lanes. If you can't, slow down.","<b>School bus, two-lane road:</b> both directions stop. <b>Four or more lanes:</b> oncoming traffic doesn't have to stop, but traffic behind the bus does.","Stay stopped until the bus moves or the driver waves you on.","<b>Roundabout:</b> slow down, yield to the circle and to pedestrians, go right (counterclockwise), don't stop or change lanes, and signal right to exit.","<b>Two-way left-turn lane:</b> 500 feet at most, and only for turning.","No U-turns on curves, near hilltops, or at intersections with a signal or police officer.","Don't cut into a funeral procession."]],
+[7,"Lines, signs and signals",1,["<b>Yellow</b> lines: opposite directions. <b>White</b> lines: same direction.","Broken lines may be crossed to pass. Solid lines should not.","<b>Red:</b> stop. Right on red is allowed after a full stop unless a sign says no.","<b>Flashing red</b> = stop sign. <b>Flashing yellow</b> = caution. <b>Dark signal</b> = four-way stop.","<b>Green arrow:</b> protected turn. <b>Flashing yellow arrow:</b> turn after yielding.","At a stop sign, stop at the line, or before the crosswalk if there's no line. Some crosswalks are unmarked.","City speed limit is <b>25</b> unless posted. Interstate minimum is <b>40</b>.","Railroad lights flashing or gate down: stop <b>15 to 50 feet</b> away. Never drive around a gate. Check for a second train.","A crossbuck alone means yield to trains. Don't shift gears on the tracks.","Work zone fines start at <b>$250</b>, then $300.","See the Signs tab for colors, shapes and signs."]],
+[8,"Everyday driving",1,["Use the <b>three-second rule</b> for following distance.","Stopping distance = reaction distance + braking distance.","Headlights on from <b>30 minutes after sunset to 30 minutes before sunrise</b>, and any time you need wipers.","Being tailgated: move right, or slow down gradually. Never brake suddenly.","Use the horn only to warn others.","Driver and front passengers must wear belts. Kids under 4, or under 40 pounds, need a child restraint. Ages 4 to 7 need a restraint or booster until 80 pounds or 4 feet 9 inches.","Children 12 and under are safest in the back. Never put a rear-facing seat in front of an airbag.","Don't drive so slowly that you block traffic. Pull over and let cars pass.","<b>Deer:</b> where there's one, expect more. Don't swerve.","<b>Pulled over:</b> pull off safely, stay in the car, keep your hands on the wheel, and wait for instructions."]],
+[10,"Alcohol and drugs",1,["Illegal level: <b>0.08%</b> for adults, <b>0.02% under 21</b>, 0.04% for commercial drivers.","Refusing a test: license gone for <b>one year</b>.","First administrative offense at 0.08% or more: 90-day suspension.","<b>Abuse and Lose (under 21):</b> 90 days without a license for alcohol-related driving offenses, having or using alcohol or drugs while driving, or altering a license.","<b>Minor in possession:</b> 30 days, then 90 days, then one year.","First DWI: up to six months in jail and a $500 fine.","DWI penalties are the same for drugs as for alcohol."]],
+[9,"Bad weather and emergencies",1,["Use <b>low beams</b> within 500 feet of an oncoming car, within 300 feet behind one, and in fog.","Snow or ice: leave <b>8 to 10 seconds</b>. Bridges freeze first.","No cruise control on wet, snowy or icy roads.","<b>Hydroplaning</b> can start above 35 mph. Ease off the gas and don't brake.","<b>Skid:</b> ease off the gas, don't brake, steer the way your rear wheels are sliding.","<b>Antilock brakes:</b> press firmly and hold. Don't pump.","<b>Brakes fail:</b> pump the pedal, then parking brake gradually, then low gear.","<b>Tire blowout or wheels off the pavement:</b> hold the wheel tight and ease off the gas.","<b>Gas pedal sticks:</b> shift to neutral and brake.","<b>Car coming head-on:</b> slow, pull right, honk. Never swing left.","<b>Stalled on tracks with a train coming:</b> get out and run toward the train, away from the tracks."]],
+[4,"Sharing the road",0,["Give motorcycles and bicycles a <b>full lane</b> when passing.","Stop completely for a blind pedestrian with a white cane or guide dog.","Never pass a car that is stopped for a pedestrian.","No sidewalk? Pedestrians walk facing traffic.","Stay out of a truck's <b>No-Zone</b> blind spots. Move back in only when you see its cab in your mirror.","At 55 mph, a loaded truck can need nearly 400 feet to stop.","Check for bikes before opening your door.","Road rage: stay calm, don't react, call <b>*55</b> (911 in metro areas)."]],
+[5,"Parking",0,["<b>Never park</b> in an intersection, on a crosswalk, sidewalk or bridge, across a driveway, by a yellow curb, by a hydrant, or facing against traffic.","<b>Downhill:</b> wheels right. <b>Uphill with a curb:</b> wheels left. <b>Uphill, no curb:</b> wheels right.","Set the parking brake every time.","Parking illegally in a disabled space costs $50 to $300."]],
+[6,"Highway driving",0,["Use the left lane only to pass.","Speed up in the acceleration lane, then merge. Slow down in the deceleration lane, not before.","Missed your exit? Take the next one. Never stop or back up.","Being passed: stay in your lane and don't speed up.","Breaking down: pull well off, use flashers, stay visible. Call *55.","Sleepy? Get off at the nearest rest stop."]],
+[1,"Permits and licenses",0,["<b>Instruction permit:</b> age 15, good for up to 12 months.","<b>At 15,</b> ride with a parent, stepparent, grandparent, guardian or driving instructor in the front seat. A driver 25 or older, licensed at least three years, also works with a parent's written permission.","<b>At 16 or older,</b> any licensed driver 21 or older in the front seat.","<b>Intermediate license:</b> age 16, permit held 182 days, 40 practice hours with 10 at night.","First 6 months: one passenger under 19 outside the family. After that, three.","No driving alone from 1 to 5 a.m., except school, work or emergencies.","<b>Full license:</b> age 18."]],
+[11,"Points",0,["Speeding 3 (2 or 3 depending on the court). Careless driving 4. Passing a stopped school bus 5. Driving while suspended 12.","<b>4 points in 12 months:</b> warning letter.","<b>8 in 18 months:</b> suspended 30 days, then 60, then 90.","<b>12 in 12 months, 18 in 24 or 24 in 36:</b> revoked for a year."]],
+[16,"Phones and distraction",0,["While moving you can't hold a phone, text, read messages, record or watch video.","Hands-free calls, voice-to-text, GPS and music are allowed.","Texting is the riskiest distraction.","Set your mirrors, seat and climate controls before you drive."]],
+[2,"The driver exam",0,["Written test: 25 questions, 20 to pass.","Driving test: you fail with more than 30 points off, a crash you cause, a traffic violation or a dangerous move.","Parallel parking: a 25 by 7 foot space, within 18 inches of the curb, in two minutes."]],
+[13,"Insurance and crashes",0,["Minimum liability is <b>25/50/25</b>: $25,000 per person, $50,000 per crash, $25,000 property.","Minor crash with no injuries: move the cars off the road.","Report within 30 days if someone was uninsured and there was an injury or more than $500 in damage."]],
+[12,"Title and registration",0,["You have <b>30 days</b> after buying a vehicle to title it.","New residents have 30 days to register.","Selling a car: report it within 30 days."]],
+[14,"Inspections and equipment",0,["Two white headlights, two red taillights, a white plate light.","Horn, wipers, muffler and mirrors must work.","Studded snow tires only from November 1 to April 1.","A load sticking out more than 5 feet behind needs a red flag by day and a red light at night."]]
+];
+const NUM=[
+["Speed",[["25 mph","City or town, unless posted"],["40 mph","Interstate minimum"],["55 mph","Lettered roads"],["60 mph","Urban interstates, and other roads outside cities"],["65 mph","Rural expressways"],["35 mph","Hydroplaning can start above this"]]],
+["Distance",[["100 ft","Signal before turning. Also no passing this close to an intersection, railroad crossing, bridge or tunnel"],["500 ft","Low beams for oncoming cars. Also the most you can drive in a center turn lane"],["300 ft","Low beams when following a car"],["15–50 ft","Stop this far from railroad tracks"],["18 in","Farthest you can be from the curb when parking"],["3 sec","Normal following distance"],["8–10 sec","Following distance on snow or ice"]]],
+["Alcohol",[["0.08%","Illegal at 21 and over"],["0.02%","Illegal under 21"],["1 year","License lost for refusing a test"],["90 days","Abuse and Lose, first offense"]]],
+["Points",[["4 in 12","Points in months: warning letter"],["8 in 18","Suspension: 30, 60, then 90 days"],["12 in 12","Revoked for one year"],["5 points","Failing to stop for a school bus"]]],
+["Permit and license",[["15 / 16 / 18","Ages for permit, intermediate, full license"],["182 days","Hold the permit this long"],["40 hours","Practice, with 10 at night"],["1–5 a.m.","No driving alone with an intermediate license"]]],
+["Money",[["25/50/25","Minimum insurance, in thousands"],["$250","Lowest first fine for speeding in a work zone"],["$50–$300","Illegal parking in a disabled space"],["30 days","To title a vehicle you bought"]]]
+];
+/* road signs, drawn on a 100 x 100 field */
+const K="#141414",Y="#ffc90e",ln=(d,w=8,c=K)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="round"/>`,fl=(d,c=K)=>`<path d="${d}" fill="${c}"/>`,
+tx=(t,x,y,s,c=K)=>`<text x="${x}" y="${y}" font-size="${s}" fill="${c}" text-anchor="middle" font-weight="900" font-family="Overpass,Arial,sans-serif">${t}</text>`,
+svg=(b,l)=>`<svg viewBox="0 0 100 100" role="img" aria-label="${l||'Road sign'}">${b}</svg>`,
+dia=(b,c=Y)=>`<path d="M50 2 98 50 50 98 2 50z" fill="${c}" stroke="${K}" stroke-width="1.5" stroke-linejoin="round"/><path d="M50 7 93 50 50 93 7 50z" fill="none" stroke="${K}" stroke-width="2"/>${b}`,
+sq=b=>`<rect x="8" y="8" width="84" height="84" rx="6" fill="#fff" stroke="${K}" stroke-width="3"/>${b}`,
+ban='<circle cx="50" cy="50" r="34" fill="none" stroke="#c4161c" stroke-width="7"/><path d="M26 26 74 74" stroke="#c4161c" stroke-width="7"/>',
+man=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><circle cx="0" cy="-20" r="5.5" fill="${K}"/><path d="M0-12V6M0 4-8 22M0 4 9 21M0-9-10 2M0-9 10 1" fill="none" stroke="${K}" stroke-width="6" stroke-linecap="round"/></g>`,
+oct='M32 4h36l28 28v36L68 96H32L4 68V32z',tri='M4 12h92L50 94z';
+const SG=[
+["Stop",`<path d="${oct}" fill="#c4161c" stroke="#fff" stroke-width="3"/>`+tx("STOP",50,60,29,"#fff"),"Full stop. Yield to cross traffic and pedestrians."],
+["Yield",`<path d="${tri}" fill="#c4161c" stroke="#c4161c" stroke-width="5" stroke-linejoin="round"/><path d="M22 22h56L50 73z" fill="#fff"/>`+tx("YIELD",50,37,14,"#c4161c"),"Slow down and let others go first."],
+["Do not enter",`<rect x="6" y="6" width="88" height="88" rx="5" fill="#fff" stroke="${K}" stroke-width="1.5"/><circle cx="50" cy="50" r="40" fill="#c4161c"/><path d="M20 43h60v14H20z" fill="#fff"/>`+tx("DO NOT",50,37,13,"#fff")+tx("ENTER",50,73,13,"#fff"),"Traffic is coming toward you. Don't go in."],
+["One way",`<rect x="3" y="30" width="94" height="40" rx="4" fill="${K}"/>`+fl("M9 43h64V34l20 16-20 16V57H9z","#fff")+tx("ONE WAY",43,54.500,11),"Drive only in the arrow's direction."],
+["No left turn",sq(ln("M59 73V46H40",8)+fl("M43 34v24L26 46z")+ban),"Don't turn left here."],
+["No right turn",sq(ln("M41 73V46h19",8)+fl("M57 34v24l17-12z")+ban),"Don't turn right here."],
+["No U-turn",sq(ln("M62 74V44a11 11 0 0 0-22 0v12",8)+fl("M28 54h24L40 70z")+ban),"Don't turn around here."],
+["Keep right",sq(fl("M22 20h22v22c0 8-3 13-11 19-8-6-11-11-11-19z")+ln("M44 84C44 64 66 62 66 36",9)+fl("M52 38h28L66 16z")),"Pass on the right side of the obstruction."],
+["Speed limit",`<rect x="14" y="3" width="72" height="94" rx="5" fill="#fff" stroke="${K}" stroke-width="3"/>`+tx("SPEED",50,25,16)+tx("LIMIT",50,42,16)+tx("55",50,84,42),"The top legal speed in ideal conditions."],
+["School crossing",`<path d="M50 3 95 40V97H5V40z" fill="#c9ea1f" stroke="${K}" stroke-width="3" stroke-linejoin="round"/>`+man(38,64,1.05)+man(64,68,.9),"Slow down and watch for children."],
+["Railroad crossing ahead",`<circle cx="50" cy="50" r="46" fill="${Y}" stroke="${K}" stroke-width="3"/>`+ln("M19 19 81 81M81 19 19 81",9)+tx("R",22,58,24)+tx("R",78,58,24),"Slow down, look and listen."],
+["Railroad crossbuck",`<path d="M46 40h8v58h-8z" fill="#888"/><g stroke="${K}" stroke-width="1.5" fill="#fff"><path d="M12 10 20 3 88 71 80 79z"/><path d="M88 10 80 3 12 71 20 79z"/></g>`,"Tracks are here. Yield to trains."],
+["No passing zone",`<path d="M4 14 97 50 4 86z" fill="${Y}" stroke="${K}" stroke-width="3" stroke-linejoin="round"/>`+tx("NO",27,40,13)+tx("PASSING",37,54,13)+tx("ZONE",30,68,13),"Finish passing before this point."],
+["Signal ahead",dia(`<rect x="38" y="22" width="24" height="56" rx="6" fill="${K}"/><circle cx="50" cy="33" r="7" fill="#e02a2a"/><circle cx="50" cy="50" r="7" fill="${Y}"/><circle cx="50" cy="67" r="7" fill="#1fa35a"/>`),"Traffic light coming up. Be ready to stop."],
+["Stop ahead",dia(ln("M50 44V32",7)+fl("M39 34h22L50 17z")+`<path d="${oct}" transform="translate(33 48) scale(.34)" fill="#c4161c"/>`),"Stop sign coming up. Start slowing."],
+["Intersection",dia(ln("M50 22v56M25 50h50",10)),"Another road crosses ahead."],
+["Side road",dia(ln("M42 22v56M42 50h33",10)),"A road joins from the side."],
+["T intersection",dia(ln("M50 78V38M26 38h48",10)),"Your road ends. You must turn."],
+["Roundabout ahead",dia([0,120,240].map(a=>`<g transform="rotate(${a} 50 50)">${ln("M36 36A20 20 0 0 1 62 34",7)}<path d="M29 43 32 27 44 38z" fill="${K}"/></g>`).join('')),"Slow down and get ready to yield."],
+["Merge",dia(ln("M46 78V34",8)+fl("M34 38h24L46 18z")+ln("M66 74C66 62 48 62 47 50",7)),"Traffic is joining from the right."],
+["Lane ends",dia(ln("M36 76V26",5)+ln("M66 76V58L52 42V26",5)+ln("M51 76V66M51 58V50",4)),"The right lane is ending. Merge left and yield."],
+["Divided highway begins",dia(fl("M44 26h12v12a6 6 0 0 1-12 0z")+ln("M36 72V40",6)+fl("M27 60h18l-9 16z")+ln("M64 76V46",6)+fl("M55 48h18L64 32z")),"A median splits the two directions ahead."],
+["Slippery when wet",dia(`<path d="M36 30q3-6 7-6h14q4 0 7 6l3 8v14H33V38z" fill="${K}"/><path d="M39 38l3-8h16l3 8z" fill="${Y}"/>`+ln("M38 56c14 8-8 14 4 24M58 56c14 8-8 14 4 24",4)),"Slow down when it's wet."],
+["Curve",dia(ln("M42 78C42 56 60 54 58 34",9)+fl("M45 37 71 34 56 17z")),"The road curves gently."],
+["Turn",dia(ln("M38 74V46H60",9)+fl("M57 33v26l19-13z")),"Sharp turn. Take it at 30 mph or less."],
+["Reverse turn",dia(ln("M36 78V56H60V36",8)+fl("M48 39h24L60 20z")),"Two sharp turns, opposite ways. 30 mph or less."],
+["Chevron",`<rect x="16" y="4" width="68" height="92" rx="4" fill="${Y}" stroke="${K}" stroke-width="3"/>`+fl("M28 16h20l24 34-24 34H28l24-34z"),"Marks a sharp curve. Slow down."],
+["Pedestrian crossing",dia(man(50,54,1.25)),"Yield to people in the crosswalk."],
+["Road work ahead",dia(tx("ROAD",50,38,15)+tx("WORK",50,55,15)+tx("AHEAD",50,72,15),"#ff8a1f"),"Work zone. Slow down, no passing."],
+["Slow-moving vehicle",`<path d="M42 8h16l38 66-8 14H12L4 74z" fill="#b3121d"/><path d="M50 26 80 78H20z" fill="#ff7a1a"/>`,"That vehicle goes under 25 mph."]
+];
+const SH=[["Octagon",`<path d="${oct}" fill="#c4161c"/>`,"Stop"],["Triangle",`<path d="${tri}" fill="#fff" stroke="#c4161c" stroke-width="9" stroke-linejoin="round"/>`,"Yield"],["Diamond",dia(""),"Warning"],["Pentagon",`<path d="M50 3 95 40V97H5V40z" fill="#c9ea1f" stroke="${K}" stroke-width="3"/>`,"School"],["Circle",`<circle cx="50" cy="50" r="46" fill="${Y}" stroke="${K}" stroke-width="3"/>`,"Railroad ahead"],["Pennant",`<path d="M4 14 97 50 4 86z" fill="${Y}" stroke="${K}" stroke-width="3"/>`,"No passing"],["Tall rectangle",`<rect x="20" y="4" width="60" height="92" rx="4" fill="#fff" stroke="${K}" stroke-width="3"/>`,"Rules, like speed limits"],["Wide rectangle",`<rect x="4" y="24" width="92" height="52" rx="4" fill="#0b6b3a" stroke="${K}" stroke-width="2"/>`,"Directions and guides"]];
+const CO=[["Red","Stop, yield or prohibited","#c4161c","#fff"],["Yellow","Warning",Y,K],["White","Rules and laws","#fff",K],["Orange","Construction","#ff8a1f",K],["Yellow-green","School","#c9ea1f",K],["Green","Directions and distance","#0b6b3a","#fff"],["Blue","Gas, food and services","#14509e","#fff"],["Brown","Parks and recreation","#6b4020","#fff"]];
+const car=`<path d="M30 54 38 32h42l9 22z" fill="#8a8c90"/><path d="M35 52 42 36h34l7 16z" fill="#dfe7ea"/><rect x="26" y="53" width="68" height="28" rx="5" fill="#8a8c90"/><path d="M30 80h11v10H30zM79 80h11v10H79z" fill="#3b3c3f"/><rect x="29" y="59" width="11" height="8" fill="#c4161c"/><rect x="80" y="59" width="11" height="8" fill="#c4161c"/><circle cx="49" cy="44" r="6" fill="#3b3c3f"/>`,arm=d=>car+ln(d,6,"#e09a00");
+const HD=[["Left turn",arm("M42 50H6"),"Arm straight out"],["Right turn",arm("M42 50H16V20"),"Arm bent up"],["Stop",arm("M42 50H16V80"),"Arm bent down"]];
+const ST=["Learn chapters 3 and 7|Day 1. Right of way and signs carry the most rules.|learn","Learn the sign colors and shapes, then take the sign quiz|Day 1. Aim for 25 or more out of 30.|signs","Take practice test 1|Day 1. Read every explanation, right or wrong.|tests","Learn chapters 8, 9 and 10|Day 2. Following distance, weather, alcohol.|learn","Skim the remaining chapters and the numbers sheet|Day 2. About 30 minutes.|numbers","Take practice tests 2 and 3|Day 2. Then use “Questions you missed” until it's empty.|tests","Take practice test 4 with answers hidden|Day 2, or the morning of the test. At 22 or better, you're ready.|tests"];
+
+/* state */
+const KEY="mo-permit-v1",blank=()=>({best:{},miss:[],steps:{},fb:true,run:null});
+let S=blank();
+const load=o=>{if(o&&typeof o=="object")S={...blank(),...o}};
+try{load(JSON.parse(localStorage.getItem(KEY)))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+try{window.claude?.hot?.snapshot(()=>S)}catch(e){}
+const mix=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.floor(Math.random()*i--);[a[i],a[j]]=[a[j],a[i]]}return a};
+const chName=n=>`Chapter ${n}`;
+/* an item is "q12" or "s4" */
+const item=id=>{const i=+id.slice(1);if(id[0]=="q"){const q=Q[i];return{t:q[1],o:q.slice(2,6),w:q[6],c:chName(q[0]),pic:""}}
+ const s=SG[i];return{t:"What does this sign mean?",o:null,w:s[2],c:"Chapter 7",pic:svg(s[1])}};
+const make=id=>{if(id[0]=="q")return{id,o:mix(Q[+id.slice(1)].slice(2,6)),p:null};
+ const i=+id.slice(1);return{id,o:mix([SG[i][0],...mix(SG.map(s=>s[0]).filter((_,k)=>k!=i)).slice(0,3)]),p:null}};
+const right=id=>id[0]=="q"?Q[+id.slice(1)][2]:SG[+id.slice(1)][0];
+const NAMES={signs:"Sign quiz",miss:"Questions you missed"};
+const title=k=>NAMES[k]||(k[0]=="t"?"Practice test "+k.slice(1):"Chapter "+k.slice(1)+" quiz");
+const ids=k=>k=="signs"?mix(SG.map((_,i)=>"s"+i)):k=="miss"?mix(S.miss):k[0]=="t"?mix(Q.map((_,i)=>i).slice((k[1]-1)*25,k[1]*25)).map(i=>"q"+i):mix(Q.map((q,i)=>[q[0],i]).filter(x=>x[0]==k.slice(1)).map(x=>"q"+x[1]));
+function begin(k){const l=ids(k);if(!l.length)return;S.run={k,n:0,l:l.map(make),done:false,fb:S.fb||!/^t/.test(k)};save();show("tests");scrollTo(0,0)}
+
+/* views */
+const V=["start","learn","numbers","signs","tests"];
+function show(v,keep){if(!V.includes(v))v="start";V.forEach(x=>$("v-"+x).hidden=x!=v);document.querySelectorAll("nav button").forEach(b=>b.dataset.v==v?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));if(!keep)scrollTo(0,0);try{history.replaceState(null,"","#"+v)}catch(e){}draw()}
+function draw(){
+ $("menu").hidden=!!S.run;$("run").hidden=!S.run;$("fb").checked=S.fb;
+ $("tlist").innerHTML=[1,2,3,4].map(n=>{const b=S.best["t"+n];return`<button data-run="t${n}">Test ${n}<small>${b==null?"Not taken":"Best "+b+"/25"+(b>19?" · pass":"")}</small></button>`}).join("");
+ $("extra").innerHTML=`<button data-run="signs">Sign quiz<small>${S.best.signs==null?SG.length+" signs":"Best "+S.best.signs+"/"+SG.length}</small></button><button data-run="miss" ${S.miss.length?"":"disabled"}>Questions you missed<small>${S.miss.length||"None yet"}</small></button>`;
+ const next=[1,2,3,4].find(n=>!(S.best["t"+n]>19))||4;$("resume").textContent=S.run&&!S.run.done?"Continue "+title(S.run.k).toLowerCase():"Start practice test "+next;$("resume").dataset.n=next;
+ if(S.run)S.run.done?result():ask()}
+function ask(){const r=S.run,c=r.l[r.n],it=item(c.id),a=right(c.id),told=c.p!=null&&r.fb;
+ $("run").innerHTML=`<div class="top"><span>${title(r.k)} · ${r.n+1} of ${r.l.length}</span><button data-a="quit">Exit</button></div><div class="prog"><i style="width:${(r.n+(c.p!=null?1:0))/r.l.length*100}%"></i></div><div class="qs">${it.pic}</div><p class="q">${it.t}</p><div class="opts">${c.o.map((o,i)=>`<button data-o="${i}" ${told?"disabled":""} class="${told?(o==a?"ok":i==c.p?"no":""):i==c.p?"pick":""}">${o}</button>`).join("")}</div>${told?`<div class="why"><b class="${c.o[c.p]==a?"ok":"no"}">${c.o[c.p]==a?"Correct.":"Not quite. The answer is: "+a+"."}</b> ${it.w} <small>${it.c}</small></div>`:""}<div class="row">${!r.fb&&r.n?`<button data-a="back">Back</button>`:""}${c.p!=null?`<button class="go" data-a="next">${r.n+1<r.l.length?"Next question":"See my score"}</button>`:""}</div>`}
+function finish(){const r=S.run;r.done=true;const s=r.l.filter(c=>c.o[c.p]==right(c.id)).length;r.s=s;if(!(S.best[r.k]>=s))S.best[r.k]=s;
+ r.l.forEach(c=>{const ok=c.o[c.p]==right(c.id);if(ok)S.miss=S.miss.filter(x=>x!=c.id);else if(!S.miss.includes(c.id))S.miss.push(c.id)});save()}
+function result(){const r=S.run,n=r.l.length,t=/^t/.test(r.k),wrong=n-r.s;
+ $("run").innerHTML=`<div class="score"><b>${r.s}/${n}</b><p>${t?(r.s>21?"Pass, with room to spare.":r.s>19?"Pass, but close. Go over the ones you missed.":"Not passing yet. You need 20."):wrong?wrong+" to review.":"All correct."}</p></div><div class="row">${S.miss.length?`<button class="go" data-run="miss">Practice missed (${S.miss.length})</button>`:""}<button data-run="${r.k}">Try again</button><button data-a="quit">All tests</button></div><h3>Answer key</h3>${[...r.l].sort((a,b)=>(a.o[a.p]==right(a.id))-(b.o[b.p]==right(b.id))).map(c=>{const it=item(c.id),a=right(c.id),ok=c.o[c.p]==a;return`<div class="key">${it.pic}<p><b>${it.t}</b></p><p>${ok?`<b style="color:var(--ok)">Correct:</b> ${a}`:`<b style="color:var(--no)">You said:</b> ${c.o[c.p]}<br><b>Answer:</b> ${a}`}</p><p class="dim">${it.w} ${it.c}.</p></div>`}).join("")}`}
+
+/* fixed content */
+$("steps").innerHTML=ST.map((s,i)=>{const[a,b]=s.split("|");return`<label class="step"><input type="checkbox" id="st${i}" data-s="${i}"><span><b>${a}</b><small>${b}</small></span></label>`}).join("");
+$("chaps").innerHTML=CH.map((c,i)=>{const n=Q.filter(q=>q[0]==c[0]).length;return`<details ${i?"":"open"}><summary>${c[0]}. ${c[1]}${c[2]?" <i>Do first</i>":""}</summary><ul>${c[3].map(x=>`<li>${x}</li>`).join("")}</ul>${n>2?`<button data-run="c${c[0]}">Quiz me: ${n} questions</button>`:""}</details>`}).join("");
+$("nums").innerHTML='<div class="nums">'+NUM.map(g=>`<div><h3>${g[0]}</h3>${g[1].map(r=>`<div class="n"><b>${r[0]}</b><span>${r[1]}</span></div>`).join("")}</div>`).join("")+"</div>";
+$("bars").innerHTML=[[20,44,18],[30,66,40],[45,100,90],[55,121,134],[60,132,160],[65,143,188],[80,176,284]].map(b=>`<div class="bar"><span>${b[0]} mph</span><div><i style="width:${b[1]/4.6}%"></i><u style="width:${b[2]/4.6}%"></u></div><span>${b[1]+b[2]} ft</span></div>`).join("");
+$("cols").innerHTML=CO.map(c=>`<div style="background:${c[2]};color:${c[3]}"><b>${c[0]}</b>${c[1]}</div>`).join("");
+const cards=a=>a.map(s=>`<div>${svg(s[1],s[0])}<b>${s[0]}</b><span>${s[2]}</span></div>`).join("");
+$("shapes").innerHTML=cards(SH);$("signs").innerHTML=cards(SG);$("hands").innerHTML=cards(HD);
+
+/* events */
+let sure=0;
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;const d=b.dataset;
+ if(d.v)show(d.v);else if(d.run)begin(d.run);
+ else if(d.o!=null){const c=S.run.l[S.run.n];c.p=+d.o;save();ask();(document.querySelector('[data-a=next]'))?.scrollIntoView({block:"nearest"})}
+ else if(d.a=="next"){if(S.run.n+1<S.run.l.length)S.run.n++;else finish();save();draw();scrollTo(0,0)}
+ else if(d.a=="back"){S.run.n--;save();draw()}
+ else if(d.a=="quit"){S.run=null;save();draw();scrollTo(0,0)}
+ else if(b.id=="resume"){S.run&&!S.run.done?show("tests"):begin("t"+d.n)}
+ else if(b.id=="toplan")$("plan").scrollIntoView();
+ else if(b.id=="reset"){if(!sure){sure=1;b.textContent="Tap again to clear everything";setTimeout(()=>{sure=0;b.textContent="Clear all progress"},4000)}else{S=blank();save();sync();draw()}}
+});
+document.addEventListener("change",e=>{const t=e.target;if(t.id=="fb")S.fb=t.checked;else if(t.dataset.s)S.steps[t.dataset.s]=t.checked;save()});
+const sync=()=>ST.forEach((_,i)=>$("st"+i).checked=!!S.steps[i]);
+addEventListener("hashchange",()=>show(location.hash.slice(1)));
+const boot=o=>{load(o);sync();show(location.hash.slice(1)||"start",true)};
+boot();window.claude?.hot?.ready?.(o=>{if(o&&o.best)boot(o)});
+}
+</script></body></html>
